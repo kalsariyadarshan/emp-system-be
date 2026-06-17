@@ -1,0 +1,50 @@
+# Development files
+.git
+.gitignore
+README.md
+docs/
+.env*
+.vscode/
+.idea/
+
+# Test files
+test/
+*.spec.ts
+*.test.ts
+jest.config.*
+
+# CI/CD files
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Log files
+*.log
+logs/
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Node modules (if not already ignored)
+node_modules/
+
+# Build artifacts that should be rebuilt
+dist/
+build/
+
+# Development dependencies
+.husky/
+commitlint.config.js
+eslint.config.*
+prettier.config.*
+
+# Docker files (not needed for Railway)
+Dockerfile*
+docker-compose*.yaml
+*.Dockerfile
+
+# Scripts not needed in production
+install-chrome.sh
+startup.*.sh
+wait-for-it.sh
